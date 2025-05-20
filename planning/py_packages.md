@@ -129,8 +129,6 @@ Notes
     For atop, consider automating text export (e.g., atop -r /var/log/atop/atop_YYYYMMDD -P PRC) to simplify parsing.
     If you need to visualize metrics, pair these packages with matplotlib or seaborn for plotting.
 
-These packages should cover most needs for system monitoring and log analysis in Python, providing flexibility to replicate or extend sar and atop functionality. If you have specific requirements (e.g., real-time vs. historical analysis), let me know for a more tailored suggestion!
-
-
+These packages should cover most needs for system monitoring and log analysis in Python, providing flexibility to replicate or extend sar and atop functionality. 
 
 
